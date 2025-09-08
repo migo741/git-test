@@ -7,3 +7,4 @@ import '@fs/smart-design/dist/style.css'
 const app = createApp(App)
 app.use(SmartDesign)
 app.mount('#app')   
+
