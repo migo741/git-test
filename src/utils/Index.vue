@@ -7,17 +7,6 @@
 <script setup lang="ts">   
 import { get } from "./utils/myAjax.js" 
 import { onMounted,ref } from 'vue';
-
-
-{
-    let fn = (arr:(number|string)[]) : number|string => {
-        return arr[1]
-    }
-    let arr = ["123",123]
-    console.log(fn(arr).length);
-
-}
-
 const current = ref(1)
 const handleChange = () => {
     current.value ++

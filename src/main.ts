@@ -1,10 +1,11 @@
 import { createApp } from 'vue'
-import './style.css'
 import App from './App.vue'
-import SmartDesign from '@fs/smart-design'
-import '@fs/smart-design/dist/style.css'
+import SmartDesign from "@fs/smart-design-crm"
+import '@fs/smart-design-crm/dist/style.css'
+import 'ant-design-vue/dist/antd.css'
+import Antd from 'ant-design-vue'
 
 const app = createApp(App)
 app.use(SmartDesign)
-app.mount('#app')   
-
+app.use(Antd);
+app.mount('#app')
